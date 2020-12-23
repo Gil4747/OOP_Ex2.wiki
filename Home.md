@@ -13,7 +13,7 @@
 ### the second part was to use the game service class to play the Pokémon's game. we used some give basic classes.
 
 ### there are the list of the wiki files that explains the classes of the second part:
-  - [ex2]()
+  - [ex2](https://github.com/Gil4747/OOP_Ex2/wiki/ex2)
   - [game service]()
   - [Arena]()
   - [CL_pokemon and CL_agent]()
