@@ -5,7 +5,7 @@
 ### - the first was to create  an directed weighted graph. we used given interfaces and the last assignment(ex1) to write the code.
 
 ### there are the list of the wiki files that explains the classes of the first part:
-  - [geoLocation and nodeData]()
+  - [geoLocation and nodeData](https://github.com/Gil4747/OOP_Ex2/wiki/nodeData-and-geoLocation)
   - [edgeData]()
   - [DWGraph_DS]()
   - [DWGraph_Algo]()
