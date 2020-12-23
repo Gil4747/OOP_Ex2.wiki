@@ -8,7 +8,7 @@
   - [geoLocation and nodeData](https://github.com/Gil4747/OOP_Ex2/wiki/nodeData-and-geoLocation)
   - [edgeData](https://github.com/Gil4747/OOP_Ex2/wiki/edgeData)
   - [DWGraph_DS](https://github.com/Gil4747/OOP_Ex2/wiki/DWGraph_DS)
-  - [DWGraph_Algo]()
+  - [DWGraph_Algo](https://github.com/Gil4747/OOP_Ex2/wiki/DWGarph_Algo)
 
 ### the second part was to use the game service class to play the Pokémon's game. we used some give basic classes.
 
