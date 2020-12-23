@@ -19,13 +19,13 @@ this class represents real place's locations.
 ## the second one is nodeData
 this class represents real vertex on the graph.
 ### there is list of functions we used:
-	 * the function getKey returns the key (id) associated with this node. 
-	 * the function getLocation returns the location of this node, if none return null. 
-	 * the function setLocation allows changing this node's location.
-	 * the function getWeight returns the weight associated with this node.
-	 * the function setWeight allows changing this node's weight.
-	 * the function getInfo returns the remark (meta data) associated with this node.
-	 * the function setInfo  allows changing the remark (meta data) associated with this node.
-	 * the function 'setTag' and 'getTag' allows setting or getting the "tag" value for temporal marking an node.
+ - the function getKey returns the key (id) associated with this node. 
+ - the function getLocation returns the location of this node, if none return null. 
+ - the function setLocation allows changing this node's location.
+ - the function getWeight returns the weight associated with this node.
+ - the function setWeight allows changing this node's weight.
+ - the function getInfo returns the remark (meta data) associated with this node.
+ - the function setInfo  allows changing the remark (meta data) associated with this node.
+ - the function 'setTag' and 'getTag' allows setting or getting the "tag" value for temporal marking an node.
 
   
