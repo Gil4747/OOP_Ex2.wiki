@@ -1,1 +1,1 @@
-Welcome to the OOP_Ex2 wiki!
+wiki page- [ex2](https://github.com/Gil4747/OOP_Ex2/wiki/ex2---general)
