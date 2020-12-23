@@ -1,4 +1,4 @@
-# the second assignment on OOP course in Ariel University.
+# the third assignment on OOP course in Ariel University.
 
 ## this assignment had two parts. 
 
