@@ -6,7 +6,7 @@
 
 ### there are the list of the wiki files that explains the classes of the first part:
   - [geoLocation and nodeData](https://github.com/Gil4747/OOP_Ex2/wiki/nodeData-and-geoLocation)
-  - [edgeData]()
+  - [edgeData](https://github.com/Gil4747/OOP_Ex2/wiki/edgeData)
   - [DWGraph_DS]()
   - [DWGraph_Algo]()
 
